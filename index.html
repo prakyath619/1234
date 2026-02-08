@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>LOVE OF MY LIFE💗</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+
+body{
+  background: radial-gradient(circle at top,#ff9a9e,#fad0c4);
+  color:white;
+  text-align:center;
+  overflow:hidden;
+}
+
+section{
+  min-height:100vh;
+  padding:40px;
+  display:none;
+  position:relative;
+  z-index:2;
+}
+.active{display:block}
+
+h1,h2{margin-bottom:20px;text-shadow:0 4px 10px rgba(0,0,0,.3)}
+p{font-size:18px}
+
+button{
+  padding:14px 32px;
+  border:none;
+  border-radius:30px;
+  background:white;
+  color:#ff4f81;
+  font-size:18px;
+  cursor:pointer;
+  margin:10px;
+  box-shadow:0 10px 25px rgba(0,0,0,.3);
+}
+
+.quiz-btn{
+  display:block;
+  width:260px;
+  margin:10px auto;
+}
+
+img{
+  width:180px;
+  height:180px;
+  object-fit:cover;
+  border-radius:20px;
+  margin:8px;
+  box-shadow:0 10px 25px rgba(0,0,0,.4);
+}
+
+.heart-big{
+  font-size:70px;
+  animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+  0%{transform:scale(1)}
+  50%{transform:scale(1.2)}
+  100%{transform:scale(1)}
+}
+
+/* Floating hearts */
+.heart{
+  position:absolute;
+  font-size:20px;
+  opacity:.75;
+  animation:floatUp linear infinite;
+  z-index:1;
+}
+@keyframes floatUp{
+  0%{transform:translateY(100vh)}
+  100%{transform:translateY(-10vh);opacity:0}
+}
+
+#feedback{
+  margin-top:15px;
+  font-size:20px;
+}
+
+#noBtn{position:absolute}
+</style>
+</head>
+
+<body>
+
+<!-- MUSIC -->
+<audio id="bgMusic" loop>
+  <source src="song.mp3" type="audio/mpeg">
+</audio>
+
+<!-- ENTRY -->
+<section class="active" id="page1">
+  <h1>Hey Love ❤️</h1>
+  <p>I made something special just for you</p>
+  <p style="font-size:14px;opacity:.8">Use earphones 🎧</p>
+  <div class="heart-big">💖</div>
+  <button onclick="start()">Enter</button>
+</section>
+
+<!-- QUIZ 1 -->
+<section id="page2">
+  <h2>Quiz 1 </h2>
+  <p>What’s my favourite thing about you?😏(had to make it cheesy)</p>
+  <button class="quiz-btn" onclick="answer(true,3)">BOOBS🤪</button>
+  <button class="quiz-btn" onclick="answer(false)">EYES👀(it’ Boobs)</button>
+  <button class="quiz-btn" onclick="answer(false)">SMILE😊(trust me it’s boobs)</button>
+  <button class="quiz-btn" onclick="answer(false)">ASS🍑(I got a better ass)</button>
+  <div id="feedback"></div>
+</section>
+
+<!-- QUIZ 2 -->
+<section id="page3">
+  <h2>Quiz 2 </h2>
+  <p>what’s my favourite song?</p>
+  <button class="quiz-btn" onclick="answer(false)">WHY THIS KOLAVERI DI</button>
+  <button class="quiz-btn" onclick="answer(true,4)">KUN FAYA KUN</button>
+  <button class="quiz-btn" onclick="answer(false)">DADDY ISSUES</button>
+  <button class="quiz-btn" onclick="answer(false)">PHOTOGRAPH</button>
+  <div id="feedback"></div>
+</section>
+
+<!-- QUIZ 3 -->
+<section id="page4">
+  <h2>Quiz 3 </h2>
+  <p>Whom would I choose?</p>
+  <button class="quiz-btn" onclick="answer(false)">MESSI🇦🇷</button>
+  <button class="quiz-btn" onclick="answer(true,5)">YOU💗</button>
+  <button class="quiz-btn" onclick="answer(false)">RONALDO 🇵🇹 </button>
+  <button class="quiz-btn" onclick="answer(false)">SLEEP🛌</button>
+  <div id="feedback"></div>
+</section>
+
+<!-- QUIZ 4 -->
+<section id="page5">
+  <h2>Quiz 4 </h2>
+  <p>What’s my favourite club?(THE MOST IMPORTANT)</p>
+  <button class="quiz-btn" onclick="answer(true,6)">BARCELONA💙❤️</button>
+  <button class="quiz-btn" onclick="answer(false)">MADRID🤍</button>
+  <button class="quiz-btn" onclick="answer(false)">MANCHESTER UNITED❤️</button>
+  <button class="quiz-btn" onclick="answer(false)">MANCHESTER CITY💙</button>
+  <div id="feedback"></div>
+</section>
+
+<!-- PHOTOS (6) -->
+<section id="page6">
+  <h2>Our Memories 📸</h2>
+  <img src="PHOTO1.jpg">
+  <img src="PHOTO2.jpg">
+  <img src="PHOTO3.jpg"><br>
+  <img src="PHOTO4.jpg">
+  <img src="PHOTO5.jpg">
+  <img src="PHOTO6.jpg"><br>
+  <button onclick="next(7)">Next 💕</button>
+</section>
+
+<!-- LETTER -->
+<section id="page7">
+  <h2>My Letter To You 💌</h2>
+  <p style="max-width:600px;margin:auto;line-height:1.7">
+    <!-- WRITE YOUR LETTER HERE -->
+    My love❤️,<br><br>
+      Ohh..Where should I start from?? okayy .<br>
+      Soo Lets goo from the BEGINNING of everything...<br>
+      It all started with u coming into my life all of sudden out of the blue... I mean we talked in 6th and I think we were good friends and everything was all good and then.. 7th had smtg else planned.. I started liking youu out of nowhere.. it was such a nice feeling tbh and then I told Raksha abt and ofc thanush and vismay also and then Raksha told u some good things abt me and shit ( see my master planning to get you... so proud of myself😎) and then all those truth or dare games (omg those were some crazy days 😂) and they used to ask  "who is ur crush"questions and I used to say ur name always and then things happened and I knew u didn't like me.. so tbh I was like at least I tried( nah I felt sad..ofc I would ..I was a kid) and then covid happened and we didn't talk (so sadd🥲) and then 9th came.. and then I tried not to talk much (cause of all those things which happened ) I didn't want to make thing awkward but then SNAP.. we were friends again... and tbh I have always loved you since I got feelings on you in 7th... it just didn't go awayy... but I didn't want to tell u and make it more awkward but it was aways there.. and in 10th everything went well and then u told u were going to Saudi and I felt sad.. and I EVEN WROTE U A LETTER AND SENT IT (such a beautiful handwriting  btw) and then 11th and 12th.. Damnn that went fastt tbhh and uk I always wanted to tell you that I loved you but I kept procrastinating it cause I knew when I told you that and u would say no or smtg (cause u already did once..duhh) I knew I would not talk to you after that if u said no when I said that(cause idk I couldn't)... so I just wanted at least enjoy the friendship we had till the time I told and thennnn Youu told me u likedd... u literally don't know how happy that made me.. like after all these GOD gave me smtg that I wished for 🥺 and uk even from 6th Idk why I always wanted to be there for you and when u were sad and when u would scold me to let you be alone... I would be mad that u yelled at me but nevertheless I always used to come back in 10 mins 😭 and uk it's always been the same and then this long distance.. Ik it affects you if I don't text you properly and it would make u feel distant, ik the presence matters so muchh and uk its the same thing for me aswell .. I might get mad sometimes but just know it's all lovee.... uk I always feel if I was there with u and make sure u were fine and u give u all the lovee u deserve but this shitty long distance..but just know I really really loveee youu andd no-one could ever loveee you like I do( that's fax) and u genuinely matter to me and you mean the world to mee and I loveee lovee how u care abt people and worry abt them and I think that's your weakness aswell but let's not get into that... just know I would be there for you at every step in your life and I completelyy trust you and us.. <br><br>
+     With Love<br>
+      
+    <br><br>
+    Prakyath
+  </p>
+  <button onclick="next(8)">One Last Thing 💖</button>
+</section>
+
+<!-- VALENTINE -->
+<section id="page8">
+  <h1>Will You Be My Valentine? 💘</h1>
+  <button onclick="yes()">YES 💕</button>
+  <button id="noBtn">NO 😢</button>
+</section>
+
+<script>
+function start(){
+  document.getElementById("bgMusic").play();
+  next(2);
+}
+
+function next(n){
+  document.querySelectorAll("section").forEach(s=>s.classList.remove("active"));
+  document.getElementById("page"+n).classList.add("active");
+}
+
+function answer(correct,nextPage){
+  const fb=document.querySelector(".active #feedback");
+  fb.innerHTML=correct?"💖 Correct!":"😜 Wrong… but still cute";
+  setTimeout(()=>{
+    fb.innerHTML="";
+    if(nextPage) next(nextPage);
+  },1200);
+}
+function yes(){
+  document.body.innerHTML=`
+    <h1 style="margin-top:40vh;">YAYYYY 💖💖💖</h1>
+    <h2>You just made me the happiest person alive 😍</h2>
+  `;
+}
+
+/* NO button escape */
+const noBtn=document.getElementById("noBtn");
+noBtn.addEventListener("mouseover",()=>{
+  noBtn.style.left=Math.random()*80+"vw";
+  noBtn.style.top=Math.random()*80+"vh";
+});
+
+/* Floating hearts */
+setInterval(()=>{
+  const h=document.createElement("div");
+  h.className="heart";
+  h.innerHTML="💗";
+  h.style.left=Math.random()*100+"vw";
+  h.style.animationDuration=(3+Math.random()*3)+"s";
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(),6000);
+},300);
+</script>
+
+</body>
+</html>
